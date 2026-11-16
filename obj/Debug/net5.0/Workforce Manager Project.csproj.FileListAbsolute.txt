@@ -1,0 +1,16 @@
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Workforce Manager Project\obj\Debug\net5.0\Workforce Manager Project.csproj.AssemblyReference.cache
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Workforce Manager Project\obj\Debug\net5.0\Workforce Manager Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Workforce Manager Project\obj\Debug\net5.0\Workforce Manager Project.AssemblyInfoInputs.cache
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Workforce Manager Project\obj\Debug\net5.0\Workforce Manager Project.AssemblyInfo.cs
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Workforce Manager Project\obj\Debug\net5.0\Workforce Manager Project.csproj.CoreCompileInputs.cache
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Workforce Manager Project\bin\Debug\net5.0\Workforce Manager Project.exe
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Workforce Manager Project\bin\Debug\net5.0\Workforce Manager Project.deps.json
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Workforce Manager Project\bin\Debug\net5.0\Workforce Manager Project.runtimeconfig.json
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Workforce Manager Project\bin\Debug\net5.0\Workforce Manager Project.runtimeconfig.dev.json
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Workforce Manager Project\bin\Debug\net5.0\Workforce Manager Project.dll
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Workforce Manager Project\bin\Debug\net5.0\ref\Workforce Manager Project.dll
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Workforce Manager Project\bin\Debug\net5.0\Workforce Manager Project.pdb
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Workforce Manager Project\obj\Debug\net5.0\Workforce Manager Project.dll
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Workforce Manager Project\obj\Debug\net5.0\ref\Workforce Manager Project.dll
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Workforce Manager Project\obj\Debug\net5.0\Workforce Manager Project.pdb
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Workforce Manager Project\obj\Debug\net5.0\Workforce Manager Project.genruntimeconfig.cache
