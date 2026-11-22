@@ -1,13 +1,13 @@
 /*******************************************************
 Name: Jacob B Muntz Jr
-Date: 11/15/2026
+Date: 11/22/2026
 Purpose: Defines base employee class for the manager.
 *******************************************************/
 using System;
 
 namespace Workforce_Manager_Project
 {
-    public class Employee
+    public abstract class Employee : IPayable
     {
         public int EmployeeID { get; set; }
         public string FirstName { get; set; }
@@ -15,6 +15,7 @@ namespace Workforce_Manager_Project
         public string Email { get; set; }
         public string PhoneNumber { get; set; }
         public Address EmployeeAddress { get; set; }
+        public abstract decimal CalculateCompensation();
 
         public Employee(int empID, string fnam, string lnam, string email, string phon, Address empAdd)
         {

@@ -1,6 +1,6 @@
 /******************************************
 Name: Jacob B Muntz Jr
-Date: 11/15/2026
+Date: 11/22/2026
 Purpose: Defines the salaried employee class.
 This class demonstrates inheritance, as it directly inherits information from the Employee class.
 ******************************************/
@@ -21,6 +21,11 @@ namespace Workforce_Manager_Project
         {
             base.ShowEmployeeInfo();
             Console.WriteLine($"Annual Salary: {AnnualSalary:C}");
+        }
+
+        public override decimal CalculateCompensation()
+        {
+            return AnnualSalary;
         }
     }
 }

@@ -1,9 +1,10 @@
 ﻿/***************************************************
 Name: Jacob B Muntz Jr
-Date: 11/15/2026
+Date: 11/22/2026
 Purpose: Main Program file for displaying information being used.
 ****************************************************/
 using System;
+using System.Collections.Generic;
 
 namespace Workforce_Manager_Project
 {
@@ -13,7 +14,7 @@ namespace Workforce_Manager_Project
         {
             Console.WriteLine("==========================================");
             Console.WriteLine("Workforce Manager");
-            Console.WriteLine("Week 1 - Employee Management");
+            Console.WriteLine("Week 2 - Employee Management");
             Console.WriteLine("Jacob B Muntz Jr");
             Console.WriteLine("==========================================");
 
@@ -37,8 +38,53 @@ namespace Workforce_Manager_Project
                 65000m
             );
 
+            HourlyEmployee employee2 = new HourlyEmployee(
+                1002,
+                "Jane",
+                "Doe",
+                "jane.doe@email.com",
+                "252-555-0143",
+                empAdd,
+                22.50m,
+                40m
+            );
+
+            CommissionEmployee employee3 = new CommissionEmployee(
+                1003,
+                "Michael",
+                "Brown",
+                "michael.brown@email.com",
+                "252-555-0144",
+                empAdd,
+                0.10m,
+                5000
+            );
+
+            List<Employee> employees = new List<Employee>();
+            employees.Add(employee1);
+            employees.Add(employee2);
+            employees.Add(employee3);
+
             Console.WriteLine("\n---- Employee Information ----");
-            employee1.ShowEmployeeInfo();
+            // Demonstrates polymorphism by calling the overridden DisplayEmployeeInfo method.
+            foreach (Employee employee in employees)
+            {
+                employee.ShowEmployeeInfo();
+                Console.WriteLine();
+            }
+
+            // Demonstrates the IPayable interface and polymorphism through CalculateCompensation.
+            List<IPayable> payableEmployees = new List<IPayable>();
+            payableEmployees.Add(employee1);
+            payableEmployees.Add(employee2);
+            payableEmployees.Add(employee3);
+
+            Console.WriteLine("\n---- Compensation Calculations using IPayable ----\n");
+            foreach (IPayable employee in payableEmployees)
+            {
+                Console.WriteLine($"Compensation: {employee.CalculateCompensation():C}");
+                Console.WriteLine();
+            }
         }
     }
 }
