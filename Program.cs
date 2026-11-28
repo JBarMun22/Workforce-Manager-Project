@@ -1,6 +1,6 @@
 ﻿/***************************************************
 Name: Jacob B Muntz Jr
-Date: 11/22/2026
+Date: 11/27/2026
 Purpose: Main Program file for displaying information being used.
 ****************************************************/
 using System;
@@ -14,13 +14,15 @@ namespace Workforce_Manager_Project
         {
             Console.WriteLine("==========================================");
             Console.WriteLine("Workforce Manager");
-            Console.WriteLine("Week 2 - Employee Management");
+            Console.WriteLine("Week 3 - Employee Management");
             Console.WriteLine("Jacob B Muntz Jr");
             Console.WriteLine("==========================================");
 
             Console.WriteLine("\nWelcome to the Workforce Manager!");
             Console.WriteLine("\nThis application demonstrates managing employee information.");
+            Console.WriteLine("This application will also display sample employee information and compensation calculations.");
 
+            // Demonstrates parameterized constructors and constructor chaining.
             Address empAdd = new Address(
                 "123 Main Street",
                 "Henderson",
@@ -66,7 +68,7 @@ namespace Workforce_Manager_Project
             employees.Add(employee3);
 
             Console.WriteLine("\n---- Employee Information ----");
-            // Demonstrates polymorphism by calling the overridden DisplayEmployeeInfo method.
+            // Demonstrates polymorphism by calling the overridden ShowEmployeeInfo method.
             foreach (Employee employee in employees)
             {
                 employee.ShowEmployeeInfo();

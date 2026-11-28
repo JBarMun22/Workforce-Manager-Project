@@ -1,6 +1,6 @@
 /************************************
 Name: Jacob B Muntz Jr
-Date: 11/22/2026
+Date: 11/27/2026
 Purpose: Defines composition class for the Employee class, which is for the manager.
 This class demonstrates composition, as it directly provides information to the Employee class that can be reused.
 ************************************/
@@ -20,6 +20,15 @@ namespace Workforce_Manager_Project
             City = city;
             State = state;
             ZipCode = zip;
+        }
+
+        //This demonstrates constructor overloading by allowing an address without a zip code.
+        public Address(string street, string city, string state)
+        {
+            Street = street;
+            City = city;
+            State = state;
+            ZipCode = string.Empty;
         }
     }
 }

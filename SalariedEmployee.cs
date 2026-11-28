@@ -1,6 +1,6 @@
 /******************************************
 Name: Jacob B Muntz Jr
-Date: 11/22/2026
+Date: 11/27/2026
 Purpose: Defines the salaried employee class.
 This class demonstrates inheritance, as it directly inherits information from the Employee class.
 ******************************************/
