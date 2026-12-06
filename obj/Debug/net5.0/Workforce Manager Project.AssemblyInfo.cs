@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Workforce Manager Project")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8ac2e67689d6a1e8b60379bbd859c5f9fc51269f")]
 [assembly: System.Reflection.AssemblyProductAttribute("Workforce Manager Project")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Workforce Manager Project")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

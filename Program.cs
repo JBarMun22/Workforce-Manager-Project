@@ -1,10 +1,11 @@
 ﻿/***************************************************
 Name: Jacob B Muntz Jr
-Date: 11/27/2026
+Date: 12/04/2026
 Purpose: Main Program file for displaying information being used.
 ****************************************************/
 using System;
 using System.Collections.Generic;
+using System.Data.SQLite;
 
 namespace Workforce_Manager_Project
 {
@@ -12,15 +13,21 @@ namespace Workforce_Manager_Project
     {
         static void Main(string[] args)
         {
+            Console.Clear();
             Console.WriteLine("==========================================");
             Console.WriteLine("Workforce Manager");
-            Console.WriteLine("Week 3 - Employee Management");
+            Console.WriteLine("Week 4 - Employee Management");
             Console.WriteLine("Jacob B Muntz Jr");
             Console.WriteLine("==========================================");
 
             Console.WriteLine("\nWelcome to the Workforce Manager!");
             Console.WriteLine("\nThis application demonstrates managing employee information.");
             Console.WriteLine("This application will also display sample employee information and compensation calculations.");
+            DatabaseManager db = new DatabaseManager();
+            SQLiteConnection conn = db.Connect();
+            db.CreateTables(conn);
+            Console.WriteLine("Database tables created successfully!");
+            Console.WriteLine("Database connection successful!");
 
             // Demonstrates parameterized constructors and constructor chaining.
             Address empAdd = new Address(
@@ -67,6 +74,47 @@ namespace Workforce_Manager_Project
             employees.Add(employee2);
             employees.Add(employee3);
 
+            // Retrieve employee records from the database.
+            List<Employee> databaseEmployees = db.GetAllEmployees(conn);
+
+            if (databaseEmployees.Count == 0)
+            {
+                db.AddEmployee(conn, employee1);
+                db.AddEmployee(conn, employee2);
+                db.AddEmployee(conn, employee3);
+
+                Console.WriteLine("Sample employees successfully added!");
+            }
+            else
+            {
+                Console.WriteLine("Employee records already exist in the database.");
+            }
+
+            // Retrieve employees after adding sample records.
+            databaseEmployees = db.GetAllEmployees(conn);
+
+            // Test updating the first employee.
+            databaseEmployees[0].FirstName = "Updated John";
+            databaseEmployees[0].Email = "updated.john@email.com";
+
+            db.UpdateEmployee(conn, databaseEmployees[0]);
+
+            // Retrieve employees after updating.
+            databaseEmployees = db.GetAllEmployees(conn);
+
+            // Test deleting the first employee.
+            db.DeleteEmployee(conn, databaseEmployees[0].EmployeeID);
+
+            // Retrieve employees after deleting.
+            databaseEmployees = db.GetAllEmployees(conn);
+
+            Console.WriteLine("\n---- Employees Retrieved From Database ----");
+
+            foreach (Employee employee in databaseEmployees)
+            {
+                employee.ShowEmployeeInfo();
+                Console.WriteLine();
+            }
             Console.WriteLine("\n---- Employee Information ----");
             // Demonstrates polymorphism by calling the overridden ShowEmployeeInfo method.
             foreach (Employee employee in employees)
@@ -87,6 +135,8 @@ namespace Workforce_Manager_Project
                 Console.WriteLine($"Compensation: {employee.CalculateCompensation():C}");
                 Console.WriteLine();
             }
+
+            conn.Close();
         }
     }
 }
