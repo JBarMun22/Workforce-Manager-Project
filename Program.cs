@@ -1,6 +1,6 @@
 ﻿/***************************************************
 Name: Jacob B Muntz Jr
-Date: 12/04/2026
+Date: 12/11/2026
 Purpose: Main Program file for displaying information being used.
 ****************************************************/
 using System;
@@ -16,7 +16,7 @@ namespace Workforce_Manager_Project
             Console.Clear();
             Console.WriteLine("==========================================");
             Console.WriteLine("Workforce Manager");
-            Console.WriteLine("Week 4 - Employee Management");
+            Console.WriteLine("Week 5 - Employee Management");
             Console.WriteLine("Jacob B Muntz Jr");
             Console.WriteLine("==========================================");
 
